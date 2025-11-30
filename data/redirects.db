@@ -1,0 +1,2404 @@
+{
+  "links": [
+    {
+      "id": 18,
+      "short_id": "auth",
+      "destination_url": "https://zhinchafoods-ftu.mdbgo.io/",
+      "bot_url": "",
+      "challenge_enabled": 1,
+      "webhook_url": null,
+      "webhook_secret": null,
+      "custom_domain": "auth-link.rdrct.dpdns.org",
+      "created_at": "2025-11-30T09:04:30.169Z"
+    },
+    
+  ],
+  "clicks": [
+    {
+      "id": 1,
+      "link_id": 4,
+      "ip": "::1",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+      "asn": "",
+      "country": "",
+      "passed_js": 0,
+      "is_bot": 0,
+      "fingerprint": null,
+      "timestamp": "2025-11-27T11:44:30.194Z"
+    },
+    {
+      "id": 2,
+      "link_id": 4,
+      "ip": "::1",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+      "asn": "",
+      "country": "",
+      "passed_js": 1,
+      "is_bot": 1,
+      "fingerprint": {
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+        "lang": "en-US",
+        "platform": "Win32",
+        "hw": 4,
+        "mem": 4,
+        "tz": "America/Los_Angeles",
+        "screen": {
+          "w": 1366,
+          "h": 768,
+          "colorDepth": 24
+        },
+        "plugins": 5,
+        "webdriver": false,
+        "touch": true,
+        "canvasHash": "ecffc210ea21eff4159916c853eb13c197f8e54d6babe044e6c3dabde4790eab",
+        "mouse": {
+          "firstMouseTime": 3.199999988079071,
+          "moveCount": 56
+        }
+      },
+      "timestamp": "2025-11-27T11:44:32.939Z"
+    },
+    {
+      "id": 3,
+      "link_id": 5,
+      "ip": "::1",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+      "asn": "",
+      "country": "",
+      "passed_js": 1,
+      "is_bot": 1,
+      "fingerprint": {
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+        "lang": "en-US",
+        "platform": "Win32",
+        "hw": 4,
+        "mem": 4,
+        "tz": "America/Los_Angeles",
+        "screen": {
+          "w": 1366,
+          "h": 768,
+          "colorDepth": 24
+        },
+        "plugins": 5,
+        "webdriver": false,
+        "touch": true,
+        "canvasHash": "ecffc210ea21eff4159916c853eb13c197f8e54d6babe044e6c3dabde4790eab",
+        "mouse": {
+          "firstMouseTime": 3.199999988079071,
+          "moveCount": 56
+        }
+      },
+      "timestamp": "2025-11-27T11:45:44.727Z"
+    },
+    {
+      "id": 4,
+      "link_id": 5,
+      "ip": "::1",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+      "asn": "",
+      "country": "",
+      "passed_js": 1,
+      "is_bot": 1,
+      "fingerprint": {
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+        "lang": "en-US",
+        "platform": "Win32",
+        "hw": 4,
+        "mem": 4,
+        "tz": "America/Los_Angeles",
+        "screen": {
+          "w": 1366,
+          "h": 768,
+          "colorDepth": 24
+        },
+        "plugins": 5,
+        "webdriver": false,
+        "touch": true,
+        "canvasHash": "ecffc210ea21eff4159916c853eb13c197f8e54d6babe044e6c3dabde4790eab",
+        "mouse": {
+          "firstMouseTime": 3.199999988079071,
+          "moveCount": 56
+        }
+      },
+      "timestamp": "2025-11-27T11:46:10.011Z"
+    },
+    {
+      "id": 5,
+      "link_id": 5,
+      "ip": "::1",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+      "asn": "",
+      "country": "",
+      "passed_js": 1,
+      "is_bot": 1,
+      "fingerprint": {
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+        "lang": "en-US",
+        "platform": "Win32",
+        "hw": 4,
+        "mem": 4,
+        "tz": "America/Los_Angeles",
+        "screen": {
+          "w": 1366,
+          "h": 768,
+          "colorDepth": 24
+        },
+        "plugins": 5,
+        "webdriver": false,
+        "touch": true,
+        "canvasHash": "ecffc210ea21eff4159916c853eb13c197f8e54d6babe044e6c3dabde4790eab",
+        "mouse": {
+          "firstMouseTime": 3.199999988079071,
+          "moveCount": 56
+        }
+      },
+      "timestamp": "2025-11-27T11:46:27.945Z"
+    },
+    {
+      "id": 6,
+      "link_id": 5,
+      "ip": "::1",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+      "asn": "",
+      "country": "",
+      "passed_js": 1,
+      "is_bot": 1,
+      "fingerprint": {
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+        "lang": "en-US",
+        "platform": "Win32",
+        "hw": 4,
+        "mem": 4,
+        "tz": "America/Los_Angeles",
+        "screen": {
+          "w": 1366,
+          "h": 768,
+          "colorDepth": 24
+        },
+        "plugins": 5,
+        "webdriver": false,
+        "touch": true,
+        "canvasHash": "ecffc210ea21eff4159916c853eb13c197f8e54d6babe044e6c3dabde4790eab",
+        "mouse": {
+          "firstMouseTime": 3.199999988079071,
+          "moveCount": 56
+        }
+      },
+      "timestamp": "2025-11-27T11:46:56.955Z"
+    },
+    {
+      "id": 7,
+      "link_id": 5,
+      "ip": "::1",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+      "asn": "",
+      "country": "",
+      "passed_js": 1,
+      "is_bot": 1,
+      "fingerprint": {
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+        "lang": "en-US",
+        "platform": "Win32",
+        "hw": 4,
+        "mem": 4,
+        "tz": "America/Los_Angeles",
+        "screen": {
+          "w": 1366,
+          "h": 768,
+          "colorDepth": 24
+        },
+        "plugins": 5,
+        "webdriver": false,
+        "touch": true,
+        "canvasHash": "ecffc210ea21eff4159916c853eb13c197f8e54d6babe044e6c3dabde4790eab",
+        "mouse": {
+          "firstMouseTime": 3.199999988079071,
+          "moveCount": 56
+        }
+      },
+      "timestamp": "2025-11-27T11:47:04.687Z"
+    },
+    {
+      "id": 8,
+      "link_id": 5,
+      "ip": "::ffff:127.0.0.1",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:145.0) Gecko/20100101 Firefox/145.0",
+      "asn": "",
+      "country": "",
+      "passed_js": 0,
+      "is_bot": 0,
+      "fingerprint": null,
+      "timestamp": "2025-11-27T11:47:41.684Z"
+    },
+    {
+      "id": 9,
+      "link_id": 5,
+      "ip": "::ffff:127.0.0.1",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:145.0) Gecko/20100101 Firefox/145.0",
+      "asn": "",
+      "country": "",
+      "passed_js": 1,
+      "is_bot": 0,
+      "fingerprint": {
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:145.0) Gecko/20100101 Firefox/145.0",
+        "lang": "en-US",
+        "platform": "Win32",
+        "hw": 4,
+        "mem": 0,
+        "tz": "America/Los_Angeles",
+        "screen": {
+          "w": 1366,
+          "h": 768,
+          "colorDepth": 24
+        },
+        "plugins": 5,
+        "webdriver": false,
+        "touch": true,
+        "canvasHash": "62f225c44d1f09969fbc77bb5a6fd5f5ff0e7c3fd568342a4775550893e069e1",
+        "mouse": {
+          "firstMouseTime": 706,
+          "moveCount": 41
+        }
+      },
+      "timestamp": "2025-11-27T11:47:44.844Z"
+    },
+    {
+      "id": 10,
+      "link_id": 5,
+      "ip": "::ffff:127.0.0.1",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:145.0) Gecko/20100101 Firefox/145.0",
+      "asn": "",
+      "country": "",
+      "passed_js": 0,
+      "is_bot": 0,
+      "fingerprint": null,
+      "timestamp": "2025-11-27T13:04:49.260Z"
+    },
+    {
+      "id": 11,
+      "link_id": 5,
+      "ip": "::ffff:127.0.0.1",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:145.0) Gecko/20100101 Firefox/145.0",
+      "asn": "",
+      "country": "",
+      "passed_js": 1,
+      "is_bot": 0,
+      "fingerprint": {
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:145.0) Gecko/20100101 Firefox/145.0",
+        "lang": "en-US",
+        "platform": "Win32",
+        "hw": 4,
+        "mem": 0,
+        "tz": "America/Los_Angeles",
+        "screen": {
+          "w": 1366,
+          "h": 768,
+          "colorDepth": 24
+        },
+        "plugins": 5,
+        "webdriver": false,
+        "touch": true,
+        "canvasHash": "62f225c44d1f09969fbc77bb5a6fd5f5ff0e7c3fd568342a4775550893e069e1",
+        "mouse": {
+          "firstMouseTime": 1265,
+          "moveCount": 13
+        }
+      },
+      "timestamp": "2025-11-27T13:04:52.329Z"
+    },
+    {
+      "id": 12,
+      "link_id": 5,
+      "ip": "::1",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+      "asn": "",
+      "country": "",
+      "passed_js": 0,
+      "is_bot": 0,
+      "fingerprint": null,
+      "timestamp": "2025-11-27T13:05:22.857Z"
+    },
+    {
+      "id": 13,
+      "link_id": 5,
+      "ip": "::1",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+      "asn": "",
+      "country": "",
+      "passed_js": 1,
+      "is_bot": 1,
+      "fingerprint": {
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+        "lang": "en-US",
+        "platform": "Win32",
+        "hw": 4,
+        "mem": 4,
+        "tz": "America/Los_Angeles",
+        "screen": {
+          "w": 1366,
+          "h": 768,
+          "colorDepth": 24
+        },
+        "plugins": 5,
+        "webdriver": false,
+        "touch": true,
+        "canvasHash": "ecffc210ea21eff4159916c853eb13c197f8e54d6babe044e6c3dabde4790eab",
+        "mouse": {
+          "firstMouseTime": null,
+          "moveCount": 0
+        }
+      },
+      "timestamp": "2025-11-27T13:05:25.735Z"
+    },
+    {
+      "id": 14,
+      "link_id": 6,
+      "ip": "::1",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+      "asn": "",
+      "country": "",
+      "passed_js": 0,
+      "is_bot": 1,
+      "fingerprint": {
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+        "lang": "en-US",
+        "platform": "Win32",
+        "hw": 4,
+        "mem": 4,
+        "tz": "America/Los_Angeles",
+        "screen": {
+          "w": 1366,
+          "h": 768,
+          "colorDepth": 24
+        },
+        "plugins": 5,
+        "webdriver": false,
+        "touch": true,
+        "canvasHash": "ecffc210ea21eff4159916c853eb13c197f8e54d6babe044e6c3dabde4790eab",
+        "mouse": {
+          "firstMouseTime": null,
+          "moveCount": 0
+        }
+      },
+      "timestamp": "2025-11-27T13:47:23.554Z"
+    },
+    {
+      "id": 15,
+      "link_id": 6,
+      "ip": "::1",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+      "asn": "",
+      "country": "",
+      "passed_js": 0,
+      "is_bot": 1,
+      "fingerprint": {
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+        "lang": "en-US",
+        "platform": "Win32",
+        "hw": 4,
+        "mem": 4,
+        "tz": "America/Los_Angeles",
+        "screen": {
+          "w": 1366,
+          "h": 768,
+          "colorDepth": 24
+        },
+        "plugins": 5,
+        "webdriver": false,
+        "touch": true,
+        "canvasHash": "ecffc210ea21eff4159916c853eb13c197f8e54d6babe044e6c3dabde4790eab",
+        "mouse": {
+          "firstMouseTime": null,
+          "moveCount": 0
+        }
+      },
+      "timestamp": "2025-11-27T13:48:47.643Z"
+    },
+    {
+      "id": 16,
+      "link_id": 6,
+      "ip": "::1",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+      "asn": "",
+      "country": "",
+      "passed_js": 0,
+      "is_bot": 1,
+      "fingerprint": {
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+        "lang": "en-US",
+        "platform": "Win32",
+        "hw": 4,
+        "mem": 4,
+        "tz": "America/Los_Angeles",
+        "screen": {
+          "w": 1366,
+          "h": 768,
+          "colorDepth": 24
+        },
+        "plugins": 5,
+        "webdriver": false,
+        "touch": true,
+        "canvasHash": "ecffc210ea21eff4159916c853eb13c197f8e54d6babe044e6c3dabde4790eab",
+        "mouse": {
+          "firstMouseTime": null,
+          "moveCount": 0
+        }
+      },
+      "timestamp": "2025-11-27T13:48:55.435Z"
+    },
+    {
+      "id": 17,
+      "link_id": 6,
+      "ip": "::1",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+      "asn": "",
+      "country": "",
+      "passed_js": 0,
+      "is_bot": 1,
+      "fingerprint": {
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+        "lang": "en-US",
+        "platform": "Win32",
+        "hw": 4,
+        "mem": 4,
+        "tz": "America/Los_Angeles",
+        "screen": {
+          "w": 1366,
+          "h": 768,
+          "colorDepth": 24
+        },
+        "plugins": 5,
+        "webdriver": false,
+        "touch": true,
+        "canvasHash": "ecffc210ea21eff4159916c853eb13c197f8e54d6babe044e6c3dabde4790eab",
+        "mouse": {
+          "firstMouseTime": null,
+          "moveCount": 0
+        }
+      },
+      "timestamp": "2025-11-27T13:49:40.477Z"
+    },
+    {
+      "id": 18,
+      "link_id": 6,
+      "ip": "::1",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+      "asn": "",
+      "country": "",
+      "passed_js": 0,
+      "is_bot": 1,
+      "fingerprint": {
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+        "lang": "en-US",
+        "platform": "Win32",
+        "hw": 4,
+        "mem": 4,
+        "tz": "America/Los_Angeles",
+        "screen": {
+          "w": 1366,
+          "h": 768,
+          "colorDepth": 24
+        },
+        "plugins": 5,
+        "webdriver": false,
+        "touch": true,
+        "canvasHash": "ecffc210ea21eff4159916c853eb13c197f8e54d6babe044e6c3dabde4790eab",
+        "mouse": {
+          "firstMouseTime": null,
+          "moveCount": 0
+        }
+      },
+      "timestamp": "2025-11-27T13:49:49.993Z"
+    },
+    {
+      "id": 19,
+      "link_id": 6,
+      "ip": "::1",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+      "asn": "",
+      "country": "",
+      "passed_js": 0,
+      "is_bot": 1,
+      "fingerprint": {
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+        "lang": "en-US",
+        "platform": "Win32",
+        "hw": 4,
+        "mem": 4,
+        "tz": "America/Los_Angeles",
+        "screen": {
+          "w": 1366,
+          "h": 768,
+          "colorDepth": 24
+        },
+        "plugins": 5,
+        "webdriver": false,
+        "touch": true,
+        "canvasHash": "ecffc210ea21eff4159916c853eb13c197f8e54d6babe044e6c3dabde4790eab",
+        "mouse": {
+          "firstMouseTime": null,
+          "moveCount": 0
+        }
+      },
+      "timestamp": "2025-11-27T13:50:10.690Z"
+    },
+    {
+      "id": 20,
+      "link_id": 6,
+      "ip": "::ffff:127.0.0.1",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:145.0) Gecko/20100101 Firefox/145.0",
+      "asn": "",
+      "country": "",
+      "passed_js": 0,
+      "is_bot": 0,
+      "fingerprint": {
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:145.0) Gecko/20100101 Firefox/145.0",
+        "lang": "en-US",
+        "platform": "Win32",
+        "hw": 4,
+        "mem": 0,
+        "tz": "America/Los_Angeles",
+        "screen": {
+          "w": 1366,
+          "h": 768,
+          "colorDepth": 24
+        },
+        "plugins": 5,
+        "webdriver": false,
+        "touch": true,
+        "canvasHash": "62f225c44d1f09969fbc77bb5a6fd5f5ff0e7c3fd568342a4775550893e069e1",
+        "mouse": {
+          "firstMouseTime": 1265,
+          "moveCount": 13
+        }
+      },
+      "timestamp": "2025-11-27T13:50:38.710Z"
+    },
+    {
+      "id": 21,
+      "link_id": 6,
+      "ip": "::ffff:127.0.0.1",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:145.0) Gecko/20100101 Firefox/145.0",
+      "asn": "",
+      "country": "",
+      "passed_js": 1,
+      "is_bot": 1,
+      "fingerprint": {
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:145.0) Gecko/20100101 Firefox/145.0",
+        "lang": "en-US",
+        "platform": "Win32",
+        "hw": 4,
+        "mem": 0,
+        "tz": "America/Los_Angeles",
+        "screen": {
+          "w": 1366,
+          "h": 768,
+          "colorDepth": 24
+        },
+        "plugins": 5,
+        "webdriver": false,
+        "touch": true,
+        "canvasHash": "62f225c44d1f09969fbc77bb5a6fd5f5ff0e7c3fd568342a4775550893e069e1",
+        "mouse": {
+          "firstMouseTime": null,
+          "moveCount": 0
+        }
+      },
+      "timestamp": "2025-11-27T13:50:41.834Z"
+    },
+    {
+      "id": 22,
+      "link_id": 6,
+      "ip": "::ffff:127.0.0.1",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:145.0) Gecko/20100101 Firefox/145.0",
+      "asn": "",
+      "country": "",
+      "passed_js": 1,
+      "is_bot": 1,
+      "fingerprint": {
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:145.0) Gecko/20100101 Firefox/145.0",
+        "lang": "en-US",
+        "platform": "Win32",
+        "hw": 4,
+        "mem": 0,
+        "tz": "America/Los_Angeles",
+        "screen": {
+          "w": 1366,
+          "h": 768,
+          "colorDepth": 24
+        },
+        "plugins": 5,
+        "webdriver": false,
+        "touch": true,
+        "canvasHash": "62f225c44d1f09969fbc77bb5a6fd5f5ff0e7c3fd568342a4775550893e069e1",
+        "mouse": {
+          "firstMouseTime": null,
+          "moveCount": 0
+        }
+      },
+      "timestamp": "2025-11-27T13:51:07.937Z"
+    },
+    {
+      "id": 23,
+      "link_id": 6,
+      "ip": "::ffff:127.0.0.1",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:145.0) Gecko/20100101 Firefox/145.0",
+      "asn": "",
+      "country": "",
+      "passed_js": 0,
+      "is_bot": 0,
+      "fingerprint": null,
+      "timestamp": "2025-11-27T13:51:22.716Z"
+    },
+    {
+      "id": 24,
+      "link_id": 6,
+      "ip": "::ffff:127.0.0.1",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:145.0) Gecko/20100101 Firefox/145.0",
+      "asn": "",
+      "country": "",
+      "passed_js": 1,
+      "is_bot": 1,
+      "fingerprint": {
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:145.0) Gecko/20100101 Firefox/145.0",
+        "lang": "en-US",
+        "platform": "Win32",
+        "hw": 4,
+        "mem": 0,
+        "tz": "America/Los_Angeles",
+        "screen": {
+          "w": 1366,
+          "h": 768,
+          "colorDepth": 24
+        },
+        "plugins": 5,
+        "webdriver": false,
+        "touch": true,
+        "canvasHash": "86386d41bf6507c3a52792a0bad2b565d8f723c9bc64a725d91afd58d9def0fb",
+        "mouse": {
+          "firstMouseTime": null,
+          "moveCount": 0
+        }
+      },
+      "timestamp": "2025-11-27T13:51:26.716Z"
+    },
+    {
+      "id": 25,
+      "link_id": 8,
+      "ip": "::1",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+      "asn": "",
+      "country": "",
+      "passed_js": 0,
+      "is_bot": 0,
+      "fingerprint": null,
+      "timestamp": "2025-11-27T15:53:15.502Z"
+    },
+    {
+      "id": 26,
+      "link_id": 8,
+      "ip": "::1",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+      "asn": "",
+      "country": "",
+      "passed_js": 1,
+      "is_bot": 1,
+      "fingerprint": {
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+        "lang": "en-US",
+        "platform": "Win32",
+        "hw": 4,
+        "mem": 4,
+        "tz": "America/Los_Angeles",
+        "screen": {
+          "w": 1366,
+          "h": 768,
+          "colorDepth": 24
+        },
+        "plugins": 5,
+        "webdriver": false,
+        "touch": true,
+        "canvasHash": "ecffc210ea21eff4159916c853eb13c197f8e54d6babe044e6c3dabde4790eab",
+        "mouse": {
+          "firstMouseTime": null,
+          "moveCount": 0
+        }
+      },
+      "timestamp": "2025-11-27T15:53:18.524Z"
+    },
+    {
+      "id": 27,
+      "link_id": 8,
+      "ip": "::ffff:127.0.0.1",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:145.0) Gecko/20100101 Firefox/145.0",
+      "asn": "",
+      "country": "",
+      "passed_js": 0,
+      "is_bot": 0,
+      "fingerprint": null,
+      "timestamp": "2025-11-27T15:53:49.197Z"
+    },
+    {
+      "id": 28,
+      "link_id": 8,
+      "ip": "::ffff:127.0.0.1",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:145.0) Gecko/20100101 Firefox/145.0",
+      "asn": "",
+      "country": "",
+      "passed_js": 1,
+      "is_bot": 1,
+      "fingerprint": {
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:145.0) Gecko/20100101 Firefox/145.0",
+        "lang": "en-US",
+        "platform": "Win32",
+        "hw": 4,
+        "mem": 0,
+        "tz": "America/Los_Angeles",
+        "screen": {
+          "w": 1366,
+          "h": 768,
+          "colorDepth": 24
+        },
+        "plugins": 5,
+        "webdriver": false,
+        "touch": true,
+        "canvasHash": "62f225c44d1f09969fbc77bb5a6fd5f5ff0e7c3fd568342a4775550893e069e1",
+        "mouse": {
+          "firstMouseTime": null,
+          "moveCount": 0
+        }
+      },
+      "timestamp": "2025-11-27T15:53:52.062Z"
+    },
+    {
+      "id": 29,
+      "link_id": 8,
+      "ip": "::ffff:127.0.0.1",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:145.0) Gecko/20100101 Firefox/145.0",
+      "asn": "",
+      "country": "",
+      "passed_js": 1,
+      "is_bot": 1,
+      "fingerprint": {
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:145.0) Gecko/20100101 Firefox/145.0",
+        "lang": "en-US",
+        "platform": "Win32",
+        "hw": 4,
+        "mem": 0,
+        "tz": "America/Los_Angeles",
+        "screen": {
+          "w": 1366,
+          "h": 768,
+          "colorDepth": 24
+        },
+        "plugins": 5,
+        "webdriver": false,
+        "touch": true,
+        "canvasHash": "62f225c44d1f09969fbc77bb5a6fd5f5ff0e7c3fd568342a4775550893e069e1",
+        "mouse": {
+          "firstMouseTime": null,
+          "moveCount": 0
+        }
+      },
+      "timestamp": "2025-11-27T15:54:14.689Z"
+    },
+    {
+      "id": 30,
+      "link_id": 8,
+      "ip": "::1",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+      "asn": "",
+      "country": "",
+      "passed_js": 1,
+      "is_bot": 1,
+      "fingerprint": {
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+        "lang": "en-US",
+        "platform": "Win32",
+        "hw": 4,
+        "mem": 4,
+        "tz": "America/Los_Angeles",
+        "screen": {
+          "w": 1366,
+          "h": 768,
+          "colorDepth": 24
+        },
+        "plugins": 5,
+        "webdriver": false,
+        "touch": true,
+        "canvasHash": "ecffc210ea21eff4159916c853eb13c197f8e54d6babe044e6c3dabde4790eab",
+        "mouse": {
+          "firstMouseTime": null,
+          "moveCount": 0
+        }
+      },
+      "timestamp": "2025-11-27T15:55:09.219Z"
+    },
+    {
+      "id": 31,
+      "link_id": 8,
+      "ip": "::1",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+      "asn": "",
+      "country": "",
+      "passed_js": 1,
+      "is_bot": 1,
+      "fingerprint": {
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+        "lang": "en-US",
+        "platform": "Win32",
+        "hw": 4,
+        "mem": 4,
+        "tz": "America/Los_Angeles",
+        "screen": {
+          "w": 1366,
+          "h": 768,
+          "colorDepth": 24
+        },
+        "plugins": 5,
+        "webdriver": false,
+        "touch": true,
+        "canvasHash": "ecffc210ea21eff4159916c853eb13c197f8e54d6babe044e6c3dabde4790eab",
+        "mouse": {
+          "firstMouseTime": null,
+          "moveCount": 0
+        }
+      },
+      "timestamp": "2025-11-27T15:55:32.220Z"
+    },
+    {
+      "id": 32,
+      "link_id": 8,
+      "ip": "::1",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36",
+      "asn": "",
+      "country": "",
+      "passed_js": 0,
+      "is_bot": 0,
+      "fingerprint": null,
+      "timestamp": "2025-11-27T15:56:23.365Z"
+    },
+    {
+      "id": 33,
+      "link_id": 8,
+      "ip": "::1",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36",
+      "asn": "",
+      "country": "",
+      "passed_js": 1,
+      "is_bot": 1,
+      "fingerprint": {
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36",
+        "lang": "en-US",
+        "platform": "Win32",
+        "hw": 4,
+        "mem": 4,
+        "tz": "America/Los_Angeles",
+        "screen": {
+          "w": 1366,
+          "h": 768,
+          "colorDepth": 24
+        },
+        "plugins": 5,
+        "webdriver": false,
+        "touch": true,
+        "canvasHash": "ecffc210ea21eff4159916c853eb13c197f8e54d6babe044e6c3dabde4790eab",
+        "mouse": {
+          "firstMouseTime": null,
+          "moveCount": 0
+        }
+      },
+      "timestamp": "2025-11-27T15:56:26.667Z"
+    },
+    {
+      "id": 34,
+      "link_id": 8,
+      "ip": "::1",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+      "asn": "",
+      "country": "",
+      "passed_js": 0,
+      "is_bot": 1,
+      "fingerprint": {
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+        "lang": "en-US",
+        "platform": "Win32",
+        "hw": 4,
+        "mem": 4,
+        "tz": "America/Los_Angeles",
+        "screen": {
+          "w": 1366,
+          "h": 768,
+          "colorDepth": 24
+        },
+        "plugins": 5,
+        "webdriver": false,
+        "touch": true,
+        "canvasHash": "ecffc210ea21eff4159916c853eb13c197f8e54d6babe044e6c3dabde4790eab",
+        "mouse": {
+          "firstMouseTime": null,
+          "moveCount": 0
+        }
+      },
+      "timestamp": "2025-11-27T16:41:21.213Z"
+    },
+    {
+      "id": 35,
+      "link_id": 8,
+      "ip": "::1",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+      "asn": "",
+      "country": "",
+      "passed_js": 0,
+      "is_bot": 1,
+      "fingerprint": {
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+        "lang": "en-US",
+        "platform": "Win32",
+        "hw": 4,
+        "mem": 4,
+        "tz": "America/Los_Angeles",
+        "screen": {
+          "w": 1366,
+          "h": 768,
+          "colorDepth": 24
+        },
+        "plugins": 5,
+        "webdriver": false,
+        "touch": true,
+        "canvasHash": "ecffc210ea21eff4159916c853eb13c197f8e54d6babe044e6c3dabde4790eab",
+        "mouse": {
+          "firstMouseTime": null,
+          "moveCount": 0
+        }
+      },
+      "timestamp": "2025-11-27T16:43:52.010Z"
+    },
+    {
+      "id": 36,
+      "link_id": 9,
+      "ip": "::1",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+      "asn": "",
+      "country": "",
+      "passed_js": 0,
+      "is_bot": 1,
+      "fingerprint": {
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+        "lang": "en-US",
+        "platform": "Win32",
+        "hw": 4,
+        "mem": 4,
+        "tz": "America/Los_Angeles",
+        "screen": {
+          "w": 1366,
+          "h": 768,
+          "colorDepth": 24
+        },
+        "plugins": 5,
+        "webdriver": false,
+        "touch": true,
+        "canvasHash": "ecffc210ea21eff4159916c853eb13c197f8e54d6babe044e6c3dabde4790eab",
+        "mouse": {
+          "firstMouseTime": null,
+          "moveCount": 0
+        }
+      },
+      "timestamp": "2025-11-27T16:48:32.633Z"
+    },
+    {
+      "id": 37,
+      "link_id": 9,
+      "ip": "::1",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+      "asn": "",
+      "country": "",
+      "passed_js": 0,
+      "is_bot": 1,
+      "fingerprint": {
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+        "lang": "en-US",
+        "platform": "Win32",
+        "hw": 4,
+        "mem": 4,
+        "tz": "America/Los_Angeles",
+        "screen": {
+          "w": 1366,
+          "h": 768,
+          "colorDepth": 24
+        },
+        "plugins": 5,
+        "webdriver": false,
+        "touch": true,
+        "canvasHash": "ecffc210ea21eff4159916c853eb13c197f8e54d6babe044e6c3dabde4790eab",
+        "mouse": {
+          "firstMouseTime": null,
+          "moveCount": 0
+        }
+      },
+      "timestamp": "2025-11-27T16:49:20.595Z"
+    },
+    {
+      "id": 38,
+      "link_id": 10,
+      "ip": "::1",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+      "asn": "",
+      "country": "",
+      "passed_js": 0,
+      "is_bot": 1,
+      "fingerprint": {
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+        "lang": "en-US",
+        "platform": "Win32",
+        "hw": 4,
+        "mem": 4,
+        "tz": "America/Los_Angeles",
+        "screen": {
+          "w": 1366,
+          "h": 768,
+          "colorDepth": 24
+        },
+        "plugins": 5,
+        "webdriver": false,
+        "touch": true,
+        "canvasHash": "ecffc210ea21eff4159916c853eb13c197f8e54d6babe044e6c3dabde4790eab",
+        "mouse": {
+          "firstMouseTime": null,
+          "moveCount": 0
+        }
+      },
+      "timestamp": "2025-11-27T16:51:06.976Z"
+    },
+    {
+      "id": 39,
+      "link_id": 10,
+      "ip": "::1",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+      "asn": "",
+      "country": "",
+      "passed_js": 0,
+      "is_bot": 1,
+      "fingerprint": {
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+        "lang": "en-US",
+        "platform": "Win32",
+        "hw": 4,
+        "mem": 4,
+        "tz": "America/Los_Angeles",
+        "screen": {
+          "w": 1366,
+          "h": 768,
+          "colorDepth": 24
+        },
+        "plugins": 5,
+        "webdriver": false,
+        "touch": true,
+        "canvasHash": "ecffc210ea21eff4159916c853eb13c197f8e54d6babe044e6c3dabde4790eab",
+        "mouse": {
+          "firstMouseTime": null,
+          "moveCount": 0
+        }
+      },
+      "timestamp": "2025-11-27T16:52:01.277Z"
+    },
+    {
+      "id": 40,
+      "link_id": 10,
+      "ip": "::1",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+      "asn": "",
+      "country": "",
+      "passed_js": 0,
+      "is_bot": 0,
+      "fingerprint": null,
+      "timestamp": "2025-11-27T17:28:52.562Z"
+    },
+    {
+      "id": 41,
+      "link_id": 10,
+      "ip": "::1",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+      "asn": "",
+      "country": "",
+      "passed_js": 1,
+      "is_bot": 1,
+      "fingerprint": {
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+        "lang": "en-US",
+        "platform": "Win32",
+        "hw": 4,
+        "mem": 4,
+        "tz": "America/Los_Angeles",
+        "screen": {
+          "w": 1366,
+          "h": 768,
+          "colorDepth": 24
+        },
+        "plugins": 5,
+        "webdriver": false,
+        "touch": true,
+        "canvasHash": "ecffc210ea21eff4159916c853eb13c197f8e54d6babe044e6c3dabde4790eab",
+        "mouse": {
+          "firstMouseTime": 1.4000000357627869,
+          "moveCount": 16
+        }
+      },
+      "timestamp": "2025-11-27T17:28:55.521Z"
+    },
+    {
+      "id": 42,
+      "link_id": 10,
+      "ip": "::1",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+      "asn": "",
+      "country": "",
+      "passed_js": 1,
+      "is_bot": 1,
+      "fingerprint": {
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+        "lang": "en-US",
+        "platform": "Win32",
+        "hw": 4,
+        "mem": 4,
+        "tz": "America/Los_Angeles",
+        "screen": {
+          "w": 1366,
+          "h": 768,
+          "colorDepth": 24
+        },
+        "plugins": 5,
+        "webdriver": false,
+        "touch": true,
+        "canvasHash": "ecffc210ea21eff4159916c853eb13c197f8e54d6babe044e6c3dabde4790eab",
+        "mouse": {
+          "firstMouseTime": null,
+          "moveCount": 0
+        }
+      },
+      "timestamp": "2025-11-27T17:29:04.203Z"
+    },
+    {
+      "id": 43,
+      "link_id": 12,
+      "ip": "::1",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+      "asn": "",
+      "country": "",
+      "passed_js": 0,
+      "is_bot": 0,
+      "fingerprint": null,
+      "timestamp": "2025-11-28T03:41:43.738Z"
+    },
+    {
+      "id": 44,
+      "link_id": 12,
+      "ip": "::1",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+      "asn": "",
+      "country": "",
+      "passed_js": 1,
+      "is_bot": 0,
+      "fingerprint": {
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+        "lang": "en-US",
+        "platform": "Win32",
+        "hw": 4,
+        "mem": 4,
+        "tz": "America/Los_Angeles",
+        "screen": {
+          "w": 1366,
+          "h": 768,
+          "colorDepth": 24
+        },
+        "plugins": 5,
+        "webdriver": false,
+        "touch": true,
+        "canvasHash": "ecffc210ea21eff4159916c853eb13c197f8e54d6babe044e6c3dabde4790eab",
+        "mouse": {
+          "firstMouseTime": 31.400000035762787,
+          "moveCount": 31
+        }
+      },
+      "timestamp": "2025-11-28T03:41:46.772Z"
+    },
+    {
+      "id": 45,
+      "link_id": 13,
+      "ip": "::1",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+      "asn": "",
+      "country": "",
+      "passed_js": 1,
+      "is_bot": 0,
+      "fingerprint": {
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+        "lang": "en-US",
+        "platform": "Win32",
+        "hw": 4,
+        "mem": 4,
+        "tz": "America/Los_Angeles",
+        "screen": {
+          "w": 1366,
+          "h": 768,
+          "colorDepth": 24
+        },
+        "plugins": 5,
+        "webdriver": false,
+        "touch": true,
+        "canvasHash": "ecffc210ea21eff4159916c853eb13c197f8e54d6babe044e6c3dabde4790eab",
+        "mouse": {
+          "firstMouseTime": 31.400000035762787,
+          "moveCount": 31
+        }
+      },
+      "timestamp": "2025-11-28T03:42:56.377Z"
+    },
+    {
+      "id": 46,
+      "link_id": 14,
+      "ip": "::ffff:127.0.0.1",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:145.0) Gecko/20100101 Firefox/145.0",
+      "asn": "",
+      "country": "",
+      "passed_js": 0,
+      "is_bot": 0,
+      "fingerprint": null,
+      "timestamp": "2025-11-28T06:51:24.503Z"
+    },
+    {
+      "id": 47,
+      "link_id": 14,
+      "ip": "::ffff:127.0.0.1",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:145.0) Gecko/20100101 Firefox/145.0",
+      "asn": "",
+      "country": "",
+      "passed_js": 1,
+      "is_bot": 1,
+      "fingerprint": {
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:145.0) Gecko/20100101 Firefox/145.0",
+        "lang": "en-US",
+        "platform": "Win32",
+        "hw": 4,
+        "mem": 0,
+        "tz": "America/Los_Angeles",
+        "screen": {
+          "w": 1366,
+          "h": 768,
+          "colorDepth": 24
+        },
+        "plugins": 5,
+        "webdriver": false,
+        "touch": true,
+        "canvasHash": "62f225c44d1f09969fbc77bb5a6fd5f5ff0e7c3fd568342a4775550893e069e1",
+        "mouse": {
+          "firstMouseTime": 16,
+          "moveCount": 94
+        }
+      },
+      "timestamp": "2025-11-28T06:51:27.465Z"
+    },
+    {
+      "id": 48,
+      "link_id": 14,
+      "ip": "::ffff:127.0.0.1",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:145.0) Gecko/20100101 Firefox/145.0",
+      "asn": "",
+      "country": "",
+      "passed_js": 0,
+      "is_bot": 0,
+      "fingerprint": null,
+      "timestamp": "2025-11-28T19:16:06.368Z"
+    },
+    {
+      "id": 49,
+      "link_id": 14,
+      "ip": "::ffff:127.0.0.1",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:145.0) Gecko/20100101 Firefox/145.0",
+      "asn": "",
+      "country": "",
+      "passed_js": 1,
+      "is_bot": 0,
+      "fingerprint": {
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:145.0) Gecko/20100101 Firefox/145.0",
+        "lang": "en-US",
+        "platform": "Win32",
+        "hw": 4,
+        "mem": 0,
+        "tz": "America/Los_Angeles",
+        "screen": {
+          "w": 1366,
+          "h": 768,
+          "colorDepth": 24
+        },
+        "plugins": 5,
+        "webdriver": false,
+        "touch": true,
+        "canvasHash": "62f225c44d1f09969fbc77bb5a6fd5f5ff0e7c3fd568342a4775550893e069e1",
+        "mouse": {
+          "firstMouseTime": 119,
+          "moveCount": 4
+        }
+      },
+      "timestamp": "2025-11-28T19:16:10.944Z"
+    },
+    {
+      "id": 50,
+      "link_id": 15,
+      "ip": "::ffff:127.0.0.1",
+      "user_agent": "Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:145.0) Gecko/20100101 Firefox/145.0",
+      "asn": "",
+      "country": "",
+      "passed_js": 0,
+      "is_bot": 0,
+      "fingerprint": null,
+      "timestamp": "2025-11-29T21:59:40.159Z"
+    },
+    {
+      "id": 51,
+      "link_id": 15,
+      "ip": "::ffff:127.0.0.1",
+      "user_agent": "Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:145.0) Gecko/20100101 Firefox/145.0",
+      "asn": "",
+      "country": "",
+      "passed_js": 1,
+      "is_bot": 1,
+      "fingerprint": {
+        "ua": "Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:145.0) Gecko/20100101 Firefox/145.0",
+        "lang": "en-US",
+        "platform": "Linux x86_64",
+        "hw": 2,
+        "mem": 0,
+        "tz": "UTC",
+        "screen": {
+          "w": 1280,
+          "h": 800,
+          "colorDepth": 24
+        },
+        "plugins": 5,
+        "webdriver": false,
+        "touch": false,
+        "canvasHash": "a0ff0a6cb68c3b7e59749019c4c6d2ff6bc061baadf5241666b66e78f6155377",
+        "mouse": {
+          "firstMouseTime": null,
+          "moveCount": 0
+        }
+      },
+      "timestamp": "2025-11-29T21:59:42.789Z"
+    },
+    {
+      "id": 52,
+      "link_id": 16,
+      "ip": "197.210.53.232",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+      "asn": "MTN NIGERIA Communication limited",
+      "country": "NG",
+      "passed_js": 0,
+      "is_bot": 0,
+      "fingerprint": null,
+      "timestamp": "2025-11-30T08:24:49.506Z"
+    },
+    {
+      "id": 53,
+      "link_id": 16,
+      "ip": "197.210.53.232",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+      "asn": "MTN NIGERIA Communication limited",
+      "country": "NG",
+      "passed_js": 1,
+      "is_bot": 0,
+      "fingerprint": {
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+        "lang": "en-US",
+        "platform": "Win32",
+        "hw": 4,
+        "mem": 4,
+        "tz": "America/Los_Angeles",
+        "screen": {
+          "w": 1366,
+          "h": 768,
+          "colorDepth": 24
+        },
+        "plugins": 5,
+        "webdriver": false,
+        "touch": true,
+        "canvasHash": "ecffc210ea21eff4159916c853eb13c197f8e54d6babe044e6c3dabde4790eab",
+        "mouse": {
+          "firstMouseTime": 204,
+          "moveCount": 23
+        }
+      },
+      "timestamp": "2025-11-30T08:24:54.867Z"
+    },
+    {
+      "id": 54,
+      "link_id": 16,
+      "ip": "197.210.53.232",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+      "asn": "MTN NIGERIA Communication limited",
+      "country": "NG",
+      "passed_js": 1,
+      "is_bot": 0,
+      "fingerprint": {
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+        "lang": "en-US",
+        "platform": "Win32",
+        "hw": 4,
+        "mem": 4,
+        "tz": "America/Los_Angeles",
+        "screen": {
+          "w": 1366,
+          "h": 768,
+          "colorDepth": 24
+        },
+        "plugins": 5,
+        "webdriver": false,
+        "touch": true,
+        "canvasHash": "ecffc210ea21eff4159916c853eb13c197f8e54d6babe044e6c3dabde4790eab",
+        "mouse": {
+          "firstMouseTime": 204,
+          "moveCount": 23
+        }
+      },
+      "timestamp": "2025-11-30T08:25:27.291Z"
+    },
+    {
+      "id": 55,
+      "link_id": 16,
+      "ip": "197.210.53.232",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+      "asn": "MTN NIGERIA Communication limited",
+      "country": "NG",
+      "passed_js": 1,
+      "is_bot": 0,
+      "fingerprint": {
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+        "lang": "en-US",
+        "platform": "Win32",
+        "hw": 4,
+        "mem": 4,
+        "tz": "America/Los_Angeles",
+        "screen": {
+          "w": 1366,
+          "h": 768,
+          "colorDepth": 24
+        },
+        "plugins": 5,
+        "webdriver": false,
+        "touch": true,
+        "canvasHash": "ecffc210ea21eff4159916c853eb13c197f8e54d6babe044e6c3dabde4790eab",
+        "mouse": {
+          "firstMouseTime": 204,
+          "moveCount": 23
+        }
+      },
+      "timestamp": "2025-11-30T08:25:47.843Z"
+    },
+    {
+      "id": 56,
+      "link_id": 16,
+      "ip": "197.210.53.232",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:145.0) Gecko/20100101 Firefox/145.0",
+      "asn": "MTN NIGERIA Communication limited",
+      "country": "NG",
+      "passed_js": 0,
+      "is_bot": 0,
+      "fingerprint": null,
+      "timestamp": "2025-11-30T08:26:19.575Z"
+    },
+    {
+      "id": 57,
+      "link_id": 16,
+      "ip": "197.210.53.232",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:145.0) Gecko/20100101 Firefox/145.0",
+      "asn": "MTN NIGERIA Communication limited",
+      "country": "NG",
+      "passed_js": 1,
+      "is_bot": 1,
+      "fingerprint": {
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:145.0) Gecko/20100101 Firefox/145.0",
+        "lang": "en-US",
+        "platform": "Win32",
+        "hw": 4,
+        "mem": 0,
+        "tz": "America/Los_Angeles",
+        "screen": {
+          "w": 1366,
+          "h": 768,
+          "colorDepth": 24
+        },
+        "plugins": 5,
+        "webdriver": false,
+        "touch": true,
+        "canvasHash": "62f225c44d1f09969fbc77bb5a6fd5f5ff0e7c3fd568342a4775550893e069e1",
+        "mouse": {
+          "firstMouseTime": null,
+          "moveCount": 0
+        }
+      },
+      "timestamp": "2025-11-30T08:26:24.434Z"
+    },
+    {
+      "id": 58,
+      "link_id": 16,
+      "ip": "197.210.53.232",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+      "asn": "MTN NIGERIA Communication limited",
+      "country": "NG",
+      "passed_js": 1,
+      "is_bot": 0,
+      "fingerprint": {
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+        "lang": "en-US",
+        "platform": "Win32",
+        "hw": 4,
+        "mem": 4,
+        "tz": "America/Los_Angeles",
+        "screen": {
+          "w": 1366,
+          "h": 768,
+          "colorDepth": 24
+        },
+        "plugins": 5,
+        "webdriver": false,
+        "touch": true,
+        "canvasHash": "ecffc210ea21eff4159916c853eb13c197f8e54d6babe044e6c3dabde4790eab",
+        "mouse": {
+          "firstMouseTime": 204,
+          "moveCount": 23
+        }
+      },
+      "timestamp": "2025-11-30T08:27:15.654Z"
+    },
+    {
+      "id": 59,
+      "link_id": 16,
+      "ip": "197.210.53.232, 172.69.224.4",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+      "asn": "MTN NIGERIA Communication limited",
+      "country": "NG",
+      "passed_js": 0,
+      "is_bot": 0,
+      "fingerprint": null,
+      "timestamp": "2025-11-30T08:42:38.219Z"
+    },
+    {
+      "id": 60,
+      "link_id": 16,
+      "ip": "197.210.53.232, 172.69.224.4",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+      "asn": "MTN NIGERIA Communication limited",
+      "country": "NG",
+      "passed_js": 1,
+      "is_bot": 0,
+      "fingerprint": {
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+        "lang": "en-US",
+        "platform": "Win32",
+        "hw": 4,
+        "mem": 4,
+        "tz": "America/Los_Angeles",
+        "screen": {
+          "w": 1366,
+          "h": 768,
+          "colorDepth": 24
+        },
+        "plugins": 5,
+        "webdriver": false,
+        "touch": true,
+        "canvasHash": "ecffc210ea21eff4159916c853eb13c197f8e54d6babe044e6c3dabde4790eab",
+        "mouse": {
+          "firstMouseTime": 70.79999995231628,
+          "moveCount": 69
+        }
+      },
+      "timestamp": "2025-11-30T08:42:43.114Z"
+    },
+    {
+      "id": 61,
+      "link_id": 16,
+      "ip": "197.210.53.232, 172.69.224.4",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+      "asn": "MTN NIGERIA Communication limited",
+      "country": "NG",
+      "passed_js": 1,
+      "is_bot": 0,
+      "fingerprint": {
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+        "lang": "en-US",
+        "platform": "Win32",
+        "hw": 4,
+        "mem": 4,
+        "tz": "America/Los_Angeles",
+        "screen": {
+          "w": 1366,
+          "h": 768,
+          "colorDepth": 24
+        },
+        "plugins": 5,
+        "webdriver": false,
+        "touch": true,
+        "canvasHash": "ecffc210ea21eff4159916c853eb13c197f8e54d6babe044e6c3dabde4790eab",
+        "mouse": {
+          "firstMouseTime": 70.79999995231628,
+          "moveCount": 69
+        }
+      },
+      "timestamp": "2025-11-30T08:42:54.209Z"
+    },
+    {
+      "id": 62,
+      "link_id": 17,
+      "ip": "197.210.53.232, 141.101.98.176",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+      "asn": "MTN NIGERIA Communication limited",
+      "country": "NG",
+      "passed_js": 0,
+      "is_bot": 0,
+      "fingerprint": {
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+        "lang": "en-US",
+        "platform": "Win32",
+        "hw": 4,
+        "mem": 4,
+        "tz": "America/Los_Angeles",
+        "screen": {
+          "w": 1366,
+          "h": 768,
+          "colorDepth": 24
+        },
+        "plugins": 5,
+        "webdriver": false,
+        "touch": true,
+        "canvasHash": "ecffc210ea21eff4159916c853eb13c197f8e54d6babe044e6c3dabde4790eab",
+        "mouse": {
+          "firstMouseTime": 70.79999995231628,
+          "moveCount": 69
+        }
+      },
+      "timestamp": "2025-11-30T09:02:14.194Z"
+    },
+    {
+      "id": 63,
+      "link_id": 17,
+      "ip": "197.210.53.232, 141.101.98.176",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+      "asn": "MTN NIGERIA Communication limited",
+      "country": "NG",
+      "passed_js": 1,
+      "is_bot": 0,
+      "fingerprint": {
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+        "lang": "en-US",
+        "platform": "Win32",
+        "hw": 4,
+        "mem": 4,
+        "tz": "America/Los_Angeles",
+        "screen": {
+          "w": 1366,
+          "h": 768,
+          "colorDepth": 24
+        },
+        "plugins": 5,
+        "webdriver": false,
+        "touch": true,
+        "canvasHash": "ecffc210ea21eff4159916c853eb13c197f8e54d6babe044e6c3dabde4790eab",
+        "mouse": {
+          "firstMouseTime": 669.1000000238419,
+          "moveCount": 55
+        }
+      },
+      "timestamp": "2025-11-30T09:02:19.850Z"
+    },
+    {
+      "id": 64,
+      "link_id": 18,
+      "ip": "197.210.53.232, 172.70.91.93",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+      "asn": "MTN NIGERIA Communication limited",
+      "country": "NG",
+      "passed_js": 1,
+      "is_bot": 0,
+      "fingerprint": {
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+        "lang": "en-US",
+        "platform": "Win32",
+        "hw": 4,
+        "mem": 4,
+        "tz": "America/Los_Angeles",
+        "screen": {
+          "w": 1366,
+          "h": 768,
+          "colorDepth": 24
+        },
+        "plugins": 5,
+        "webdriver": false,
+        "touch": true,
+        "canvasHash": "ecffc210ea21eff4159916c853eb13c197f8e54d6babe044e6c3dabde4790eab",
+        "mouse": {
+          "firstMouseTime": 669.1000000238419,
+          "moveCount": 55
+        }
+      },
+      "timestamp": "2025-11-30T09:04:53.833Z"
+    },
+    {
+      "id": 65,
+      "link_id": 18,
+      "ip": "197.210.53.232, 172.70.91.251",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+      "asn": "MTN NIGERIA Communication limited",
+      "country": "NG",
+      "passed_js": 0,
+      "is_bot": 0,
+      "fingerprint": {
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+        "lang": "en-US",
+        "platform": "Win32",
+        "hw": 4,
+        "mem": 4,
+        "tz": "America/Los_Angeles",
+        "screen": {
+          "w": 1366,
+          "h": 768,
+          "colorDepth": 24
+        },
+        "plugins": 5,
+        "webdriver": false,
+        "touch": true,
+        "canvasHash": "ecffc210ea21eff4159916c853eb13c197f8e54d6babe044e6c3dabde4790eab",
+        "mouse": {
+          "firstMouseTime": 204,
+          "moveCount": 23
+        }
+      },
+      "timestamp": "2025-11-30T09:06:02.034Z"
+    },
+    {
+      "id": 66,
+      "link_id": 18,
+      "ip": "197.210.53.232, 172.70.91.251",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+      "asn": "MTN NIGERIA Communication limited",
+      "country": "NG",
+      "passed_js": 1,
+      "is_bot": 1,
+      "fingerprint": {
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+        "lang": "en-US",
+        "platform": "Win32",
+        "hw": 4,
+        "mem": 4,
+        "tz": "America/Los_Angeles",
+        "screen": {
+          "w": 1366,
+          "h": 768,
+          "colorDepth": 24
+        },
+        "plugins": 5,
+        "webdriver": false,
+        "touch": true,
+        "canvasHash": "ecffc210ea21eff4159916c853eb13c197f8e54d6babe044e6c3dabde4790eab",
+        "mouse": {
+          "firstMouseTime": 12.100000023841858,
+          "moveCount": 34
+        }
+      },
+      "timestamp": "2025-11-30T09:06:10.815Z"
+    },
+    {
+      "id": 67,
+      "link_id": 18,
+      "ip": "197.210.53.232, 141.101.99.105",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+      "asn": "MTN NIGERIA Communication limited",
+      "country": "NG",
+      "passed_js": 1,
+      "is_bot": 1,
+      "fingerprint": {
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+        "lang": "en-US",
+        "platform": "Win32",
+        "hw": 4,
+        "mem": 4,
+        "tz": "America/Los_Angeles",
+        "screen": {
+          "w": 1366,
+          "h": 768,
+          "colorDepth": 24
+        },
+        "plugins": 5,
+        "webdriver": false,
+        "touch": true,
+        "canvasHash": "ecffc210ea21eff4159916c853eb13c197f8e54d6babe044e6c3dabde4790eab",
+        "mouse": {
+          "firstMouseTime": 12.100000023841858,
+          "moveCount": 34
+        }
+      },
+      "timestamp": "2025-11-30T09:07:37.754Z"
+    },
+    {
+      "id": 68,
+      "link_id": 18,
+      "ip": "197.210.53.232, 141.101.99.105",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+      "asn": "MTN NIGERIA Communication limited",
+      "country": "NG",
+      "passed_js": 1,
+      "is_bot": 1,
+      "fingerprint": {
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+        "lang": "en-US",
+        "platform": "Win32",
+        "hw": 4,
+        "mem": 4,
+        "tz": "America/Los_Angeles",
+        "screen": {
+          "w": 1366,
+          "h": 768,
+          "colorDepth": 24
+        },
+        "plugins": 5,
+        "webdriver": false,
+        "touch": true,
+        "canvasHash": "ecffc210ea21eff4159916c853eb13c197f8e54d6babe044e6c3dabde4790eab",
+        "mouse": {
+          "firstMouseTime": 12.100000023841858,
+          "moveCount": 34
+        }
+      },
+      "timestamp": "2025-11-30T09:07:47.130Z"
+    },
+    {
+      "id": 69,
+      "link_id": 18,
+      "ip": "197.210.53.232, 141.101.98.66",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+      "asn": "MTN NIGERIA Communication limited",
+      "country": "NG",
+      "passed_js": 0,
+      "is_bot": 0,
+      "fingerprint": {
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+        "lang": "en-US",
+        "platform": "Win32",
+        "hw": 4,
+        "mem": 4,
+        "tz": "America/Los_Angeles",
+        "screen": {
+          "w": 1366,
+          "h": 768,
+          "colorDepth": 24
+        },
+        "plugins": 5,
+        "webdriver": false,
+        "touch": true,
+        "canvasHash": "ecffc210ea21eff4159916c853eb13c197f8e54d6babe044e6c3dabde4790eab",
+        "mouse": {
+          "firstMouseTime": 669.1000000238419,
+          "moveCount": 55
+        }
+      },
+      "timestamp": "2025-11-30T09:08:17.120Z"
+    },
+    {
+      "id": 70,
+      "link_id": 18,
+      "ip": "197.210.53.232, 141.101.98.66",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+      "asn": "MTN NIGERIA Communication limited",
+      "country": "NG",
+      "passed_js": 1,
+      "is_bot": 0,
+      "fingerprint": {
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+        "lang": "en-US",
+        "platform": "Win32",
+        "hw": 4,
+        "mem": 4,
+        "tz": "America/Los_Angeles",
+        "screen": {
+          "w": 1366,
+          "h": 768,
+          "colorDepth": 24
+        },
+        "plugins": 5,
+        "webdriver": false,
+        "touch": true,
+        "canvasHash": "ecffc210ea21eff4159916c853eb13c197f8e54d6babe044e6c3dabde4790eab",
+        "mouse": {
+          "firstMouseTime": 409,
+          "moveCount": 13
+        }
+      },
+      "timestamp": "2025-11-30T09:08:21.621Z"
+    },
+    {
+      "id": 71,
+      "link_id": 18,
+      "ip": "197.210.53.232, 172.64.192.12",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+      "asn": "MTN NIGERIA Communication limited",
+      "country": "NG",
+      "passed_js": 0,
+      "is_bot": 1,
+      "fingerprint": {
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+        "lang": "en-US",
+        "platform": "Win32",
+        "hw": 4,
+        "mem": 4,
+        "tz": "America/Los_Angeles",
+        "screen": {
+          "w": 1366,
+          "h": 768,
+          "colorDepth": 24
+        },
+        "plugins": 5,
+        "webdriver": false,
+        "touch": true,
+        "canvasHash": "ecffc210ea21eff4159916c853eb13c197f8e54d6babe044e6c3dabde4790eab",
+        "mouse": {
+          "firstMouseTime": 12.100000023841858,
+          "moveCount": 34
+        }
+      },
+      "timestamp": "2025-11-30T09:13:02.627Z"
+    },
+    {
+      "id": 72,
+      "link_id": 18,
+      "ip": "197.210.53.232, 172.68.186.129",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+      "asn": "MTN NIGERIA Communication limited",
+      "country": "NG",
+      "passed_js": 0,
+      "is_bot": 0,
+      "fingerprint": {
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+        "lang": "en-US",
+        "platform": "Win32",
+        "hw": 4,
+        "mem": 4,
+        "tz": "America/Los_Angeles",
+        "screen": {
+          "w": 1366,
+          "h": 768,
+          "colorDepth": 24
+        },
+        "plugins": 5,
+        "webdriver": false,
+        "touch": true,
+        "canvasHash": "ecffc210ea21eff4159916c853eb13c197f8e54d6babe044e6c3dabde4790eab",
+        "mouse": {
+          "firstMouseTime": 409,
+          "moveCount": 13
+        }
+      },
+      "timestamp": "2025-11-30T09:14:03.180Z"
+    },
+    {
+      "id": 73,
+      "link_id": 18,
+      "ip": "197.210.53.232, 172.68.186.129",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+      "asn": "MTN NIGERIA Communication limited",
+      "country": "NG",
+      "passed_js": 1,
+      "is_bot": 1,
+      "fingerprint": {
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+        "lang": "en-US",
+        "platform": "Win32",
+        "hw": 4,
+        "mem": 4,
+        "tz": "America/Los_Angeles",
+        "screen": {
+          "w": 1366,
+          "h": 768,
+          "colorDepth": 24
+        },
+        "plugins": 5,
+        "webdriver": false,
+        "touch": true,
+        "canvasHash": "ecffc210ea21eff4159916c853eb13c197f8e54d6babe044e6c3dabde4790eab",
+        "mouse": {
+          "firstMouseTime": 9,
+          "moveCount": 33
+        }
+      },
+      "timestamp": "2025-11-30T09:14:09.434Z"
+    },
+    {
+      "id": 74,
+      "link_id": 19,
+      "ip": "::ffff:127.0.0.1",
+      "user_agent": "curl/8.5.0",
+      "asn": "",
+      "country": "",
+      "passed_js": 0,
+      "is_bot": 1,
+      "fingerprint": null,
+      "timestamp": "2025-11-30T09:19:19.920Z"
+    },
+    {
+      "id": 75,
+      "link_id": 19,
+      "ip": "::ffff:127.0.0.1",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+      "asn": "",
+      "country": "",
+      "passed_js": 0,
+      "is_bot": 0,
+      "fingerprint": null,
+      "timestamp": "2025-11-30T09:19:33.892Z"
+    },
+    {
+      "id": 76,
+      "link_id": 19,
+      "ip": "::ffff:127.0.0.1",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+      "asn": "",
+      "country": "",
+      "passed_js": 0,
+      "is_bot": 0,
+      "fingerprint": null,
+      "timestamp": "2025-11-30T09:22:34.361Z"
+    },
+    {
+      "id": 77,
+      "link_id": 19,
+      "ip": "::ffff:127.0.0.1",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+      "asn": "",
+      "country": "",
+      "passed_js": 0,
+      "is_bot": 0,
+      "fingerprint": null,
+      "timestamp": "2025-11-30T09:23:09.044Z"
+    },
+    {
+      "id": 78,
+      "link_id": 19,
+      "ip": "::ffff:127.0.0.1",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+      "asn": "",
+      "country": "",
+      "passed_js": 0,
+      "is_bot": 0,
+      "fingerprint": null,
+      "timestamp": "2025-11-30T09:30:39.258Z"
+    },
+    {
+      "id": 79,
+      "link_id": 19,
+      "ip": "::ffff:127.0.0.1",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+      "asn": "",
+      "country": "",
+      "passed_js": 0,
+      "is_bot": 0,
+      "fingerprint": null,
+      "timestamp": "2025-11-30T09:32:42.108Z"
+    },
+    {
+      "id": 80,
+      "link_id": 19,
+      "ip": "::ffff:127.0.0.1",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+      "asn": "",
+      "country": "",
+      "passed_js": 0,
+      "is_bot": 0,
+      "fingerprint": null,
+      "timestamp": "2025-11-30T09:33:13.872Z"
+    },
+    {
+      "id": 81,
+      "link_id": 19,
+      "ip": "::ffff:127.0.0.1",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)",
+      "asn": "",
+      "country": "",
+      "passed_js": 0,
+      "is_bot": 0,
+      "fingerprint": null,
+      "timestamp": "2025-11-30T09:33:18.683Z"
+    },
+    {
+      "id": 82,
+      "link_id": 19,
+      "ip": "197.210.53.232, 162.158.216.13",
+      "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+      "asn": "MTN NIGERIA Communication limited",
+      "country": "NG",
+      "passed_js": 0,
+      "is_bot": 1,
+      "fingerprint": {
+        "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0",
+        "lang": "en-US",
+        "platform": "Win32",
+        "hw": 4,
+        "mem": 4,
+        "tz": "America/Los_Angeles",
+        "screen": {
+          "w": 1366,
+          "h": 768,
+          "colorDepth": 24
+        },
+        "plugins": 5,
+        "webdriver": false,
+        "touch": true,
+        "canvasHash": "ecffc210ea21eff4159916c853eb13c197f8e54d6babe044e6c3dabde4790eab",
+        "mouse": {
+          "firstMouseTime": 12.100000023841858,
+          "moveCount": 34
+        }
+      },
+      "timestamp": "2025-11-30T09:38:13.011Z"
+    }
+  ],
+  "admins": [
+    {
+      "id": 1,
+      "username": "admin",
+      "password_hash": "$2a$10$zVKlv6jU0gWeHFXMbnWazOcZfG5UeB2OQAYURGyYdY8ZjF9JmyRbu"
+    }
+  ],
+  "nextLinkId": 20,
+  "nextClickId": 83,
+  "domains": [
+    {
+      "id": 3,
+      "domain": "auth-link.rdrct.dpdns.org",
+      "owner": "admin",
+      "verified": true,
+      "verification_token": "940df851c728c2a781a52f9c",
+      "created_at": "2025-11-30T08:14:29.193Z",
+      "expires_at": "2026-11-30T08:19:24.715Z",
+      "last_verification_attempt": "2025-11-30T08:14:45.999Z"
+    }
+  ],
+  "nextDomainId": 4,
+  "audit": [
+    {
+      "id": 1,
+      "timestamp": "2025-11-27T15:51:18.474Z",
+      "action": "verify_attempt",
+      "domain": "redirect.trikrosaki.com",
+      "user": "admin",
+      "success": true
+    },
+    {
+      "id": 2,
+      "timestamp": "2025-11-27T15:52:07.074Z",
+      "action": "domain_deleted",
+      "domain": "trikrosaki.com",
+      "user": "admin"
+    },
+    {
+      "id": 3,
+      "timestamp": "2025-11-28T06:53:17.836Z",
+      "action": "verify_attempt",
+      "domain": "redirect.trikrosaki.com",
+      "user": "admin",
+      "success": true
+    },
+    {
+      "id": 4,
+      "timestamp": "2025-11-30T08:11:58.639Z",
+      "action": "domain_deleted",
+      "domain": "redirect.trikrosaki.com",
+      "user": "admin"
+    },
+    {
+      "id": 5,
+      "timestamp": "2025-11-30T08:14:46.003Z",
+      "action": "verify_attempt",
+      "domain": "auth-link.rdrct.dpdns.org",
+      "user": "admin",
+      "success": false
+    },
+    {
+      "id": 6,
+      "timestamp": "2025-11-30T08:19:24.718Z",
+      "action": "verify_attempt",
+      "domain": "auth-link.rdrct.dpdns.org",
+      "user": "admin",
+      "success": true
+    }
+  ],
+  "nextAuditId": 7,
+  "nextDeliveryId": 5,
+  "deliveries": [
+    {
+      "id": 1,
+      "link_id": 14,
+      "webhook_url": "https://api.telegram.org/bot6106561885:AAF0EmQXOgj_TVWoaiJ75Exmhjx_WcD-SZo/sendMessage?chat_id=5643928959&text=",
+      "webhook_secret": null,
+      "payload": {
+        "event": "click",
+        "click": {
+          "id": 46,
+          "link_id": 14,
+          "ip": "::ffff:127.0.0.1",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:145.0) Gecko/20100101 Firefox/145.0",
+          "asn": "",
+          "country": "",
+          "passed_js": 0,
+          "is_bot": 0,
+          "fingerprint": null,
+          "timestamp": "2025-11-28T06:51:24.503Z"
+        },
+        "link": {
+          "id": 14,
+          "short_id": "mylink",
+          "destination_url": "https://m.emailnotifications.microsoft.com/rest/head/mirrorPage/@BdW5AvSvj1aHHNYgNl9FvR0b_n7KXNGa66NIdiR4xdo2wthlKwwMJkeVnOzCKDVc5foRXrv7TYgypkVtXQMDWj4UV67nelvsVMFw4IcxY9ZV-SGl.html"
+        }
+      },
+      "status": "failed",
+      "attempts": 5,
+      "last_error": "Request failed with status code 400",
+      "last_response": null,
+      "created_at": "2025-11-28T06:51:24.509Z",
+      "last_attempt_at": "2025-11-28T06:53:06.359Z"
+    },
+    {
+      "id": 2,
+      "link_id": 14,
+      "webhook_url": "https://api.telegram.org/bot6106561885:AAF0EmQXOgj_TVWoaiJ75Exmhjx_WcD-SZo/sendMessage?chat_id=5643928959&text=",
+      "webhook_secret": null,
+      "payload": {
+        "event": "click",
+        "click": {
+          "id": 47,
+          "link_id": 14,
+          "ip": "::ffff:127.0.0.1",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:145.0) Gecko/20100101 Firefox/145.0",
+          "asn": "",
+          "country": "",
+          "passed_js": 1,
+          "is_bot": 1,
+          "fingerprint": {
+            "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:145.0) Gecko/20100101 Firefox/145.0",
+            "lang": "en-US",
+            "platform": "Win32",
+            "hw": 4,
+            "mem": 0,
+            "tz": "America/Los_Angeles",
+            "screen": {
+              "w": 1366,
+              "h": 768,
+              "colorDepth": 24
+            },
+            "plugins": 5,
+            "webdriver": false,
+            "touch": true,
+            "canvasHash": "62f225c44d1f09969fbc77bb5a6fd5f5ff0e7c3fd568342a4775550893e069e1",
+            "mouse": {
+              "firstMouseTime": 16,
+              "moveCount": 94
+            }
+          },
+          "timestamp": "2025-11-28T06:51:27.465Z"
+        },
+        "link": {
+          "id": 14,
+          "short_id": "mylink",
+          "destination_url": "https://m.emailnotifications.microsoft.com/rest/head/mirrorPage/@BdW5AvSvj1aHHNYgNl9FvR0b_n7KXNGa66NIdiR4xdo2wthlKwwMJkeVnOzCKDVc5foRXrv7TYgypkVtXQMDWj4UV67nelvsVMFw4IcxY9ZV-SGl.html"
+        }
+      },
+      "status": "failed",
+      "attempts": 5,
+      "last_error": "Request failed with status code 400",
+      "last_response": null,
+      "created_at": "2025-11-28T06:51:27.472Z",
+      "last_attempt_at": "2025-11-28T06:53:06.557Z"
+    },
+    {
+      "id": 3,
+      "link_id": 14,
+      "webhook_url": "https://api.telegram.org/bot6106561885:AAF0EmQXOgj_TVWoaiJ75Exmhjx_WcD-SZo/sendMessage?chat_id=5643928959&text=",
+      "webhook_secret": null,
+      "payload": {
+        "event": "click",
+        "click": {
+          "id": 48,
+          "link_id": 14,
+          "ip": "::ffff:127.0.0.1",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:145.0) Gecko/20100101 Firefox/145.0",
+          "asn": "",
+          "country": "",
+          "passed_js": 0,
+          "is_bot": 0,
+          "fingerprint": null,
+          "timestamp": "2025-11-28T19:16:06.368Z"
+        },
+        "link": {
+          "id": 14,
+          "short_id": "mylink",
+          "destination_url": "https://m.emailnotifications.microsoft.com/rest/head/mirrorPage/@BdW5AvSvj1aHHNYgNl9FvR0b_n7KXNGa66NIdiR4xdo2wthlKwwMJkeVnOzCKDVc5foRXrv7TYgypkVtXQMDWj4UV67nelvsVMFw4IcxY9ZV-SGl.html"
+        }
+      },
+      "status": "failed",
+      "attempts": 5,
+      "last_error": "timeout of 5000ms exceeded",
+      "last_response": null,
+      "created_at": "2025-11-28T19:16:06.380Z",
+      "last_attempt_at": "2025-11-28T19:17:42.485Z"
+    },
+    {
+      "id": 4,
+      "link_id": 14,
+      "webhook_url": "https://api.telegram.org/bot6106561885:AAF0EmQXOgj_TVWoaiJ75Exmhjx_WcD-SZo/sendMessage?chat_id=5643928959&text=",
+      "webhook_secret": null,
+      "payload": {
+        "event": "click",
+        "click": {
+          "id": 49,
+          "link_id": 14,
+          "ip": "::ffff:127.0.0.1",
+          "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:145.0) Gecko/20100101 Firefox/145.0",
+          "asn": "",
+          "country": "",
+          "passed_js": 1,
+          "is_bot": 0,
+          "fingerprint": {
+            "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:145.0) Gecko/20100101 Firefox/145.0",
+            "lang": "en-US",
+            "platform": "Win32",
+            "hw": 4,
+            "mem": 0,
+            "tz": "America/Los_Angeles",
+            "screen": {
+              "w": 1366,
+              "h": 768,
+              "colorDepth": 24
+            },
+            "plugins": 5,
+            "webdriver": false,
+            "touch": true,
+            "canvasHash": "62f225c44d1f09969fbc77bb5a6fd5f5ff0e7c3fd568342a4775550893e069e1",
+            "mouse": {
+              "firstMouseTime": 119,
+              "moveCount": 4
+            }
+          },
+          "timestamp": "2025-11-28T19:16:10.944Z"
+        },
+        "link": {
+          "id": 14,
+          "short_id": "mylink",
+          "destination_url": "https://m.emailnotifications.microsoft.com/rest/head/mirrorPage/@BdW5AvSvj1aHHNYgNl9FvR0b_n7KXNGa66NIdiR4xdo2wthlKwwMJkeVnOzCKDVc5foRXrv7TYgypkVtXQMDWj4UV67nelvsVMFw4IcxY9ZV-SGl.html"
+        }
+      },
+      "status": "failed",
+      "attempts": 5,
+      "last_error": "Request failed with status code 400",
+      "last_response": null,
+      "created_at": "2025-11-28T19:16:10.970Z",
+      "last_attempt_at": "2025-11-28T19:18:08.100Z"
+    }
+  ]
+}

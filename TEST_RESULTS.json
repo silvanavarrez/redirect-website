@@ -1,0 +1,41 @@
+{
+  "passed": [
+    "Database file exists and is valid JSON",
+    "All core modules load without errors"
+  ],
+  "failed": [
+    {
+      "name": "Server is running and accessible",
+      "error": ""
+    },
+    {
+      "name": "Admin dashboard loads",
+      "error": ""
+    },
+    {
+      "name": "Create domain page loads",
+      "error": ""
+    },
+    {
+      "name": "Admin routes are registered",
+      "error": ""
+    },
+    {
+      "name": "Anti-bot middleware is active",
+      "error": ""
+    },
+    {
+      "name": "CSS and static files are served",
+      "error": ""
+    },
+    {
+      "name": "Non-existent routes return appropriate status",
+      "error": ""
+    },
+    {
+      "name": "Database has all required collections",
+      "error": "Missing collection: webhooks"
+    }
+  ],
+  "timestamp": "2025-11-28T07:02:53.842Z"
+}

@@ -1,0 +1,372 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Link Detail</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      min-height: 100vh;
+      color: #333;
+    }
+
+    .navbar {
+      background: rgba(255, 255, 255, 0.98);
+      backdrop-filter: blur(10px);
+      box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
+      padding: 0;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .navbar-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .navbar-brand {
+      font-size: 1.5rem;
+      font-weight: 700;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      text-decoration: none;
+    }
+
+    .navbar-menu {
+      display: flex;
+      gap: 2rem;
+      list-style: none;
+    }
+
+    .navbar-menu a {
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    .navbar-menu a:hover {
+      color: #667eea;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 2rem;
+    }
+
+    .card {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+      padding: 2rem;
+      margin-bottom: 2rem;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .card-header {
+      border-bottom: 2px solid #f0f0f0;
+      padding-bottom: 1rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .card-header h1 {
+      font-size: 1.8rem;
+      color: #333;
+      margin: 0;
+    }
+
+    h2 { font-size: 1.4rem; color: #333; margin: 2rem 0 1rem 0; }
+    h3 { font-size: 1.1rem; color: #333; margin: 1rem 0 0.75rem 0; }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+      margin-bottom: 2rem;
+    }
+
+    .stat-card {
+      background: #f9f9f9;
+      padding: 1.5rem;
+      border-radius: 8px;
+      border-left: 4px solid #667eea;
+    }
+
+    .stat-label {
+      font-weight: 600;
+      color: #666;
+      font-size: 0.9rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .stat-value {
+      font-size: 2rem;
+      font-weight: 700;
+      color: #667eea;
+    }
+
+    .filter-form {
+      background: #f9f9f9;
+      padding: 1.5rem;
+      border-radius: 8px;
+      margin-bottom: 1.5rem;
+    }
+
+    .filter-form form {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+      align-items: flex-end;
+    }
+
+    .form-group {
+      flex: 1;
+      min-width: 200px;
+    }
+
+    .form-group label {
+      display: block;
+      margin-bottom: 0.5rem;
+      font-weight: 600;
+      color: #333;
+      font-size: 0.9rem;
+    }
+
+    .form-group input {
+      width: 100%;
+      padding: 0.5rem;
+      border: 2px solid #e0e0e0;
+      border-radius: 6px;
+      font-size: 0.95rem;
+      transition: border-color 0.3s;
+    }
+
+    .form-group input:focus {
+      outline: none;
+      border-color: #667eea;
+      box-shadow: 0 0 0 2px rgba(102, 126, 234, 0.1);
+    }
+
+    .btn {
+      padding: 0.5rem 1.25rem;
+      border: none;
+      border-radius: 6px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      cursor: pointer;
+      transition: all 0.3s;
+      text-decoration: none;
+      display: inline-block;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
+    }
+
+    .btn-secondary {
+      background: #f0f0f0;
+      color: #333;
+    }
+
+    .btn-secondary:hover {
+      background: #e0e0e0;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1rem 0;
+    }
+
+    table thead {
+      background: #f8f9fa;
+    }
+
+    table th {
+      padding: 1rem;
+      text-align: left;
+      font-weight: 600;
+      color: #333;
+      border-bottom: 2px solid #e0e0e0;
+    }
+
+    table td {
+      padding: 1rem;
+      border-bottom: 1px solid #e0e0e0;
+    }
+
+    table tr:hover {
+      background: #f8f9fa;
+    }
+
+    .list-2col {
+      columns: 2;
+      column-gap: 2rem;
+    }
+
+    .list-2col li {
+      margin-bottom: 0.75rem;
+      break-inside: avoid;
+    }
+
+    .footer {
+      text-align: center;
+      padding: 2rem;
+      color: #999;
+      margin-top: 4rem;
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        padding: 1rem;
+      }
+      .navbar-inner {
+        flex-direction: column;
+        gap: 1rem;
+      }
+      .navbar-menu {
+        gap: 1rem;
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+      .filter-form form {
+        flex-direction: column;
+      }
+      .form-group {
+        width: 100%;
+      }
+      .list-2col {
+        columns: 1;
+      }
+      table {
+        font-size: 0.9rem;
+      }
+      table th, table td {
+        padding: 0.75rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="navbar-inner">
+      <a href="/admin" class="navbar-brand">🔒 AntiBot Redirect</a>
+      <ul class="navbar-menu">
+        <li><a href="/admin">Dashboard</a></li>
+        <li><a href="/admin/domains">Domains</a></li>
+        <li><a href="/admin/analytics">Analytics</a></li>
+        <li><a href="/admin/logout">Logout</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="container">
+    <div class="card">
+      <div class="card-header">
+        <h1>📈 Link Analytics - <code style="color: #667eea;"><%= link ? link.short_id : 'N/A' %></code></h1>
+      </div>
+
+      <div class="filter-form">
+        <form method="get">
+          <div class="form-group">
+            <label for="from">From</label>
+            <input type="datetime-local" id="from" name="from" value="<%= from || '' %>">
+          </div>
+          <div class="form-group">
+            <label for="to">To</label>
+            <input type="datetime-local" id="to" name="to" value="<%= to || '' %>">
+          </div>
+          <button type="submit" class="btn btn-primary">🔍 Filter</button>
+          <a href="/admin/analytics" class="btn btn-secondary">← Back</a>
+        </form>
+      </div>
+
+      <div class="grid">
+        <div class="stat-card">
+          <div class="stat-label">Total Clicks</div>
+          <div class="stat-value"><%= clicks.length %></div>
+        </div>
+      </div>
+
+      <h2>Breakdown by Country</h2>
+      <% if (Object.keys(byCountry).length === 0) { %>
+        <p style="color: #999;">No data yet</p>
+      <% } else { %>
+        <ul style="columns: 2; column-gap: 2rem;">
+          <% Object.keys(byCountry).sort((a,b) => byCountry[b] - byCountry[a]).forEach(function(c){ %>
+            <li style="margin-bottom: 0.75rem; break-inside: avoid;"><strong><%= c %>:</strong> <%= byCountry[c] %> clicks</li>
+          <% }) %>
+        </ul>
+      <% } %>
+
+      <h2>Breakdown by Browser/User Agent</h2>
+      <% if (Object.keys(byBrowser).length === 0) { %>
+        <p style="color: #999;">No data yet</p>
+      <% } else { %>
+        <ul style="columns: 2; column-gap: 2rem;">
+          <% Object.keys(byBrowser).sort((a,b) => byBrowser[b] - byBrowser[a]).forEach(function(b){ %>
+            <li style="margin-bottom: 0.75rem; break-inside: avoid;"><strong><%= b.substring(0, 60) %><% if (b.length > 60) { %>...<%}%>:</strong> <%= byBrowser[b] %> clicks</li>
+          <% }) %>
+        </ul>
+      <% } %>
+
+      <h2>Recent Click Details</h2>
+      <% if (clicks.length === 0) { %>
+        <p style="text-align: center; color: #999; padding: 2rem;">No clicks recorded yet</p>
+      <% } else { %>
+        <table>
+          <thead>
+            <tr>
+              <th>Time</th>
+              <th>IP Address</th>
+              <th>User Agent</th>
+              <th>Country</th>
+              <th>ASN</th>
+              <th>Bot?</th>
+              <th>JS Challenge</th>
+            </tr>
+          </thead>
+          <tbody>
+            <% clicks.slice().reverse().forEach(function(c){ %>
+              <tr>
+                <td><small><%= new Date(c.timestamp).toLocaleString() %></small></td>
+                <td><code><%= c.ip %></code></td>
+                <td><small><%= c.user_agent.substring(0, 60) %><% if (c.user_agent.length > 60) { %>...<%}%></small></td>
+                <td><%= c.country %></td>
+                <td><%= c.asn %></td>
+                <td><span style="<%= c.is_bot ? 'color: #d9534f; font-weight: bold;' : 'color: #5cb85c; font-weight: bold;' %>"><%= c.is_bot ? '❌ Yes' : '✓ No' %></span></td>
+                <td><span style="<%= c.passed_js ? 'color: #5cb85c; font-weight: bold;' : 'color: #d9534f; font-weight: bold;' %>"><%= c.passed_js ? '✓ Passed' : '❌ Failed' %></span></td>
+              </tr>
+            <% }) %>
+          </tbody>
+        </table>
+      <% } %>
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>&copy; 2025 AntiBot Redirect Platform. All rights reserved.</p>
+  </div>
+</body>
+</html>

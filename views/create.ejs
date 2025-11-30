@@ -1,0 +1,354 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Create Link</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      min-height: 100vh;
+      color: #333;
+    }
+
+    .navbar {
+      background: rgba(255, 255, 255, 0.98);
+      backdrop-filter: blur(10px);
+      box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
+      padding: 0;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .navbar-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .navbar-brand {
+      font-size: 1.5rem;
+      font-weight: 700;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      text-decoration: none;
+    }
+
+    .navbar-menu {
+      display: flex;
+      gap: 2rem;
+      list-style: none;
+    }
+
+    .navbar-menu a {
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    .navbar-menu a:hover {
+      color: #667eea;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 2rem;
+    }
+
+    .card {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+      padding: 2rem;
+      margin-bottom: 2rem;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .card-header {
+      border-bottom: 2px solid #f0f0f0;
+      padding-bottom: 1rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .card-header h1 {
+      font-size: 1.8rem;
+      color: #333;
+      margin: 0;
+    }
+
+    .form-group {
+      margin-bottom: 1.5rem;
+    }
+
+    .form-group label {
+      display: block;
+      margin-bottom: 0.5rem;
+      font-weight: 600;
+      color: #333;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 0.75rem;
+      border: 2px solid #e0e0e0;
+      border-radius: 8px;
+      font-size: 1rem;
+      font-family: inherit;
+      transition: border-color 0.3s;
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      outline: none;
+      border-color: #667eea;
+      box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+    }
+
+    .checkbox-label {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-weight: normal;
+      cursor: pointer;
+    }
+
+    .checkbox-label input {
+      width: auto;
+      margin: 0;
+    }
+
+    .info-box {
+      background: #f0f4ff;
+      padding: 1.5rem;
+      border-radius: 8px;
+      border-left: 4px solid #667eea;
+      margin-bottom: 1.5rem;
+    }
+
+    .info-box h4 {
+      color: #667eea;
+      margin-top: 0;
+      margin-bottom: 0.75rem;
+    }
+
+    .info-box p {
+      margin-bottom: 0.75rem;
+      line-height: 1.6;
+    }
+
+    .info-box p:last-child {
+      margin-bottom: 0;
+    }
+
+    pre {
+      background: #2d2d2d;
+      color: #f8f8f2;
+      padding: 1rem;
+      border-radius: 6px;
+      overflow-x: auto;
+      margin: 0.75rem 0;
+      font-family: 'Courier New', monospace;
+      font-size: 0.9rem;
+    }
+
+    code {
+      font-family: 'Courier New', monospace;
+      background: #f5f5f5;
+      padding: 0.25rem 0.5rem;
+      border-radius: 4px;
+    }
+
+    .btn {
+      padding: 0.75rem 1.5rem;
+      border: none;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: all 0.3s;
+      text-decoration: none;
+      display: inline-block;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4);
+    }
+
+    .btn-secondary {
+      background: #f0f0f0;
+      color: #333;
+    }
+
+    .btn-secondary:hover {
+      background: #e0e0e0;
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1.5rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .footer {
+      text-align: center;
+      padding: 2rem;
+      color: #999;
+      margin-top: 4rem;
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        padding: 1rem;
+      }
+      .navbar-inner {
+        flex-direction: column;
+        gap: 1rem;
+      }
+      .navbar-menu {
+        gap: 1rem;
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+      .form-row {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="navbar-inner">
+      <a href="/admin" class="navbar-brand">🔒 AntiBot Redirect</a>
+      <ul class="navbar-menu">
+        <li><a href="/admin">Dashboard</a></li>
+        <li><a href="/admin/domains">Domains</a></li>
+        <li><a href="/admin/analytics">Analytics</a></li>
+        <li><a href="/admin/logout">Logout</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="container">
+    <div class="card">
+      <div class="card-header">
+        <h1>➕ Create New Redirect Link</h1>
+      </div>
+
+      <form method="post" action="/admin/links">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="short_id">Short ID</label>
+            <input type="text" id="short_id" name="short_id" placeholder="e.g., mylink" required>
+          </div>
+          <div class="form-group">
+            <label for="custom_domain">Custom Domain (optional)</label>
+            <select id="custom_domain" name="custom_domain">
+              <option value="">-- Use default domain --</option>
+              <% (domains||[]).forEach(function(d){ %>
+                <option value="<%= d.domain %>"><%= d.domain %> <%= d.verified ? '✓' : '(pending)' %></option>
+              <% }) %>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="destination_url">Destination URL</label>
+          <input type="url" id="destination_url" name="destination_url" placeholder="https://example.com/page" required>
+        </div>
+
+        <div class="form-group">
+          <label for="bot_url">Bot Fallback URL (optional)</label>
+          <input type="url" id="bot_url" name="bot_url" placeholder="https://example.com/bot-fallback">
+          <small style="color: #666; display: block; margin-top: 0.25rem;">This URL is shown to detected bots instead of the main destination.</small>
+        </div>
+
+        <div class="info-box">
+          <h4>🪝 Webhook Configuration</h4>
+          <p>Set up webhooks to receive real-time notifications when your redirect links are clicked.</p>
+          <div class="form-group" style="margin-bottom: 0;">
+            <label for="webhook_url">Webhook URL (optional)</label>
+            <input type="url" id="webhook_url" name="webhook_url" placeholder="https://your-app.com/webhook">
+            <small style="color: #666; display: block; margin-top: 0.25rem;">Your endpoint will receive POST requests with click data.</small>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="webhook_secret">Webhook Secret (optional)</label>
+          <input type="text" id="webhook_secret" name="webhook_secret" placeholder="your-secret-key">
+          <small style="color: #666; display: block; margin-top: 0.25rem;">Used to HMAC-sign webhook payloads. Verify signature header <code>x-hook-signature</code>.</small>
+        </div>
+
+        <div class="info-box" style="background: #fff9e6; border-left-color: #ffc107;">
+          <h4 style="color: #ff9800;">📋 Webhook Signature Example</h4>
+          <p><strong>Payload verification (Node.js example):</strong></p>
+          <pre><code>const crypto = require('crypto');
+const secret = 'your-webhook-secret';
+const payload = req.body; // raw JSON body
+const signature = req.headers['x-hook-signature']; // "sha256=abc123..."
+
+const hmac = crypto.createHmac('sha256', secret)
+  .update(JSON.stringify(payload))
+  .digest('hex');
+
+if (signature !== `sha256=${hmac}`) {
+  throw new Error('Invalid signature');
+}</code></pre>
+        </div>
+
+        <div class="form-group">
+          <label for="email_destination_param">Email destination parameter (optional)</label>
+          <input type="text" id="email_destination_param" name="email_destination_param" placeholder="e.g., email">
+          <small style="color: #666; display: block; margin-top: 0.25rem;">If set, the destination will receive the provided email value under this query parameter name.</small>
+        </div>
+
+        <div class="form-group">
+          <label for="email_source_keys">Email source keys (optional)</label>
+          <input type="text" id="email_source_keys" name="email_source_keys" placeholder="e.g., cms,email,#email">
+          <small style="color: #666; display: block; margin-top: 0.25rem;">Comma-separated list of incoming query parameter names to look for the email value (checked in order). Use a source starting with <code>#</code> to indicate the value may appear in the URL fragment — the app provides a helper <code>/h/:shortId</code> which captures fragments and forwards them as an internal <code>__frag</code> parameter.</small>
+        </div>
+
+        <div class="form-group">
+          <label class="checkbox-label">
+            <input type="checkbox" name="challenge_enabled" checked>
+            Enable JavaScript Challenge (anti-bot protection)
+          </label>
+          <small style="color: #666; display: block; margin-top: 0.25rem;">When enabled, browsers must complete a challenge before being redirected. Bots are automatically blocked.</small>
+        </div>
+
+        <div style="display: flex; gap: 1rem; margin-top: 2rem;">
+          <button type="submit" class="btn btn-primary">✓ Create Link</button>
+          <a href="/admin" class="btn btn-secondary">← Cancel</a>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>&copy; 2025 AntiBot Redirect Platform. All rights reserved.</p>
+  </div>
+</body>
+</html>

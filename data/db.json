@@ -1,0 +1,50 @@
+{
+  "links": [
+    {
+      "id": 1,
+      "short_id": "test1",
+      "destination_url": "https://example.com/target",
+      "bot_url": null,
+      "challenge_enabled": 0,
+      "webhook_url": null,
+      "webhook_secret": null,
+      "custom_domain": null,
+      "email_destination_param": "email",
+      "email_source_keys": "cms,email,#email",
+      "created_at": "2025-11-30T00:00:00.000Z"
+    }
+  ],
+  "clicks": [],
+  "admins": [
+    {
+      "id": 1,
+      "username": "admin",
+      "password_hash": "$2a$10$BkXKONY1PouDwEvifHKix.iUt7LwEP3zmRkQbdhl9qlj4iOF03CfC"
+    }
+  ],
+  "webhooks": [],
+  "nextLinkId": 1,
+  "nextClickId": 1,
+  "nextWebhookId": 1,
+  "domains": [
+    {
+      "id": 1,
+      "domain": "local-test.example",
+      "owner": "tester",
+      "verified": true,
+      "verification_token": "303389ff7a3a9265c403144b",
+      "created_at": "2025-11-27T12:40:59.205Z",
+      "expires_at": "2026-11-27T13:02:37.941Z"
+    },
+    {
+      "id": 2,
+      "domain": "trikrosaki.com",
+      "owner": "self",
+      "verified": false,
+      "verification_token": "e4e5aec241a59efc5a0e41fb",
+      "created_at": "2025-11-27T13:38:28.069Z",
+      "expires_at": null
+    }
+  ],
+  "nextDomainId": 3
+}
